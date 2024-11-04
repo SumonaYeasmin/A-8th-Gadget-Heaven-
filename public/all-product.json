@@ -1,0 +1,201 @@
+[
+  {
+    "product_id": "C001",
+    "product_title": "UltraBook X15",
+    "product_image": "https://i.imgur.com/WkPbZVt.jpeg",
+    "category": "Computers",
+    "price": 1299.99,
+    "description": "High-performance laptop for professionals and power users.",
+    "Specification": [
+      "Processor: Intel Core i7, 11th Gen",
+      "RAM: 16GB",
+      "Storage: 512GB SSD",
+      "Graphics: NVIDIA GTX 1650",
+      "Display: 15.6-inch Full HD"
+    ],
+    "availability": true,
+    "rating": 4.5
+  },
+  {
+    "product_id": "C002",
+    "product_title": "BudgetBook 14",
+    "product_image":"https://i.imgur.com/WkPbZVt.jpeg",
+    "category": "Computers",
+    "price": 499.99,
+    "description": "Affordable laptop for everyday tasks and online learning.",
+    "Specification": [
+      "Processor: Intel Core i3, 10th Gen",
+      "RAM: 8GB",
+      "Storage: 256GB SSD",
+      "Display: 14-inch HD"
+    ],
+    "availability": true,
+    "rating": 4.1
+  },
+  {
+    "product_id": "C003",
+    "product_title": "Gaming Beast GX",
+    "product_image": "https://i.imgur.com/WkPbZVt.jpeg",
+    "category": "Computers",
+    "price": 1799.99,
+    "description": "Powerful gaming laptop with top-notch graphics and fast refresh rate.",
+    "Specification": [
+      "Processor: AMD Ryzen 9",
+      "RAM: 32GB",
+      "Storage: 1TB SSD",
+      "Graphics: NVIDIA RTX 3080",
+      "Display: 17.3-inch QHD, 165Hz"
+    ],
+    "availability": false,
+    "rating": 4.8
+  },
+  {
+    "product_id": "P001",
+    "product_title": "iPhone 15 Pro",
+    "product_image": "https://i.imgur.com/UrEQb1I.jpeg",
+    "category": "Phones",
+    "price": 1199.99,
+    "description": "The latest iPhone with advanced features and an improved camera.",
+    "Specification": [
+      "6.1-inch Super Retina XDR display",
+      "A17 Bionic chip",
+      "Triple-camera system",
+      "Up to 1TB storage",
+      "5G support"
+    ],
+    "availability": true,
+    "rating": 4.8
+  },
+  {
+    "product_id": "P002",
+    "product_title": "Samsung Galaxy S23",
+    "product_image": "https://i.imgur.com/UrEQb1I.jpeg",
+    "category": "Phones",
+    "price": 999.99,
+    "description": "Flagship Samsung phone with stunning display and high-end camera.",
+    "Specification": [
+      "6.5-inch Dynamic AMOLED 2X",
+      "Snapdragon 8 Gen 2",
+      "Quad-camera system",
+      "Battery: 4500mAh",
+      "128GB storage"
+    ],
+    "availability": true,
+    "rating": 4.7
+  },
+  {
+    "product_id": "P003",
+    "product_title": "Google Pixel 8",
+    "product_image": "https://i.imgur.com/UrEQb1I.jpeg",
+    "category": "Phones",
+    "price": 799.99,
+    "description": "Google's latest smartphone with AI-powered features.",
+    "Specification": [
+      "6.3-inch OLED display",
+      "Google Tensor G3 chip",
+      "Dual-camera system",
+      "128GB storage",
+      "Android 14"
+    ],
+    "availability": true,
+    "rating": 4.5
+  },
+  {
+    "product_id": "S001",
+    "product_title": "SmartWatch Z",
+    "product_image": "https://i.imgur.com/qMY56tB.jpeg",
+    "category": "Smart Watches",
+    "price": 249.99,
+    "description": "Versatile smartwatch with fitness tracking and customizable watch faces.",
+    "Specification": [
+      "1.5-inch AMOLED display",
+      "Heart rate monitor",
+      "GPS tracking",
+      "Battery life: Up to 7 days",
+      "Water resistance: 5 ATM"
+    ],
+    "availability": true,
+    "rating": 4.6
+  },
+  {
+    "product_id": "S002",
+    "product_title": "FitTrack Pro",
+    "product_image": "https://i.imgur.com/qMY56tB.jpeg",
+    "category": "Smart Watches",
+    "price": 179.99,
+    "description": "Lightweight smartwatch for fitness enthusiasts.",
+    "Specification": [
+      "1.2-inch LCD display",
+      "Activity tracking",
+      "Sleep monitoring",
+      "Battery life: Up to 5 days",
+      "Waterproof"
+    ],
+    "availability": false,
+    "rating": 4.3
+  },
+  {
+    "product_id": "CH001",
+    "product_title": "Fast Charger 30W",
+    "product_image": "https://i.imgur.com/ea3J8B0.jpeg",
+    "category": "Chargers",
+    "price": 29.99,
+    "description": "30W fast charger compatible with most smartphones and tablets.",
+    "Specification": [
+      "Output: 30W",
+      "USB-C and USB-A ports",
+      "Overheat protection",
+      "Compact design"
+    ],
+    "availability": true,
+    "rating": 4.4
+  },
+  {
+    "product_id": "CH002",
+    "product_title": "Dual-Port USB Charger 20W",
+    "product_image": "https://i.imgur.com/ea3J8B0.jpeg",
+    "category": "Chargers",
+    "price": 19.99,
+    "description": "Dual-port USB charger for charging multiple devices simultaneously.",
+    "Specification": [
+      "Output: 20W",
+      "Dual USB-A ports",
+      "Portable and compact",
+      "Safety certified"
+    ],
+    "availability": true,
+    "rating": 4.2
+  },
+  {
+    "product_id": "PB001",
+    "product_title": "PowerMax 20000mAh Power Bank",
+    "product_image": "https://i.imgur.com/bmUJmYU.jpeg",
+    "category": "Power Bank",
+    "price": 49.99,
+    "description": "High-capacity power bank with dual USB output and quick charging.",
+    "Specification": [
+      "Capacity: 20000mAh",
+      "Dual USB output",
+      "LED battery indicator",
+      "Supports fast charging"
+    ],
+    "availability": true,
+    "rating": 4.7
+  },
+  {
+    "product_id": "PB002",
+    "product_title": "Mini 10000mAh Power Bank",
+    "product_image": "https://i.imgur.com/bmUJmYU.jpeg",
+    "category": "Power Bank",
+    "price": 29.99,
+    "description": "Compact and lightweight power bank for on-the-go charging.",
+    "Specification": [
+      "Capacity: 10000mAh",
+      "Single USB output",
+      "Portable design",
+      "Battery status indicator"
+    ],
+    "availability": false,
+    "rating": 4.4
+  }
+]

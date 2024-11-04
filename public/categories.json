@@ -1,0 +1,22 @@
+[
+    {
+        "category_id": "C",
+        "category": "Computers"
+    },
+    {
+        "category_id": "P",
+        "category": "Phones"
+    },
+    {
+        "category_id": "S",
+        "category": "Smart Watches"
+    },
+    {
+        "category_id": "CH",
+        "category": "Chargers"
+    },
+    {
+        "category_id": "PB",
+        "category": "Power Bank"
+    }
+]

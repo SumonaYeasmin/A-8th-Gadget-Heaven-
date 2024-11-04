@@ -7,6 +7,7 @@ import {
 import Home from "../pages/Home";
 import Statistics from "../pages/Statistics";
 import Dashboard from "../pages/Dashboard";
+import AllProductCards from '../Components/AllProductCards' ;
 
   const router = createBrowserRouter([
     {
@@ -15,7 +16,20 @@ import Dashboard from "../pages/Dashboard";
       children:[
         {
           path:'/',
-          element: <Home></Home>
+          element: <Home></Home>,
+          loader: () => fetch('../categories.json'),
+          children: [
+            {
+              path: '/',
+              element: <AllProductCards />,
+              loader: ()=> fetch('../all-product.json')
+            },
+            {
+              path: '/:category',
+              element: <AllProductCards />,
+              loader: ()=> fetch('../all-product.json')
+            }
+          ]
         },
         {
           path:'/ statistics',

@@ -4,7 +4,7 @@ import { LuShoppingCart } from "react-icons/lu";
 
 const NavBar = () => {
     return (
-        <div className=" bg-[#9538E2] text-white">
+        <div className=" bg-[#9538E2] text-white mx-12">
             <div className="navbar container mx-auto">
                 <div className="navbar-start">
                     <div className="dropdown">
