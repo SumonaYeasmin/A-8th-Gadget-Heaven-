@@ -27,4 +27,28 @@ const setStoredCardList =(product)=>{
     }
 }
 
-export {setStoredCardList, getStoredCardList};
+const getStoredWishList = ()=>{
+    const stordWish = localStorage.getItem('wish-list')
+    if(stordWish){
+        const stordWishListInt = JSON.parse(stordWish)
+        return console.log(stordWishListInt)
+        
+    }
+    else{
+        return [];
+    }
+}
+const setStoredWishList =(wishList)=>{
+    const storedWishList = getStoredWishList();
+    const isExist = storedWishList.find(item => item.product_id === wishList.product_id)
+    if(isExist){
+        alert('Already added thid product');
+    }
+    else{
+        storedWishList.push(wishList);
+        const stordWishListStr = JSON.stringify(storedWishList)
+        localStorage.setItem(stordWishListStr);
+    }
+}
+
+export {setStoredCardList, getStoredCardList, setStoredWishList, getStoredWishList};
