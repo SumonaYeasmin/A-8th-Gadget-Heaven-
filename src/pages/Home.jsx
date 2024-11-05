@@ -15,11 +15,11 @@ const Home = () => {
             <Banner></Banner>
             <div className="container mx-auto">
                 <h1 className="text-center font-bold text-3xl my-8">Explore Cutting-Edge Gadgets</h1>
-                <div className="grid grid-cols-12 gap-10">
-                    <div className="col-span-2 bg-white shadow-2xl">
+                <div className="flex gap-10">
+                    <div className="w-1/5">
                         <Categories categories={categories}/>
                     </div>
-                    <div className="col-span-10 ">
+                    <div className="w-4/5">
                         <Outlet />
                     </div>
                 </div>

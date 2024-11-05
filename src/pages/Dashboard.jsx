@@ -26,15 +26,15 @@ const Dashboard = () => {
 
     return (
 
-        <div>
+        <div className="">
 
-            <div className="bg-purple-600 pt-10 pb-20 place-items-center">
+            <div className="bg-purple-600 pt-10 pb-20 p-1 ">
                 <Heading title='Dashboard' subtitle="Explore the latest gadgets that will take your experience to the next level. From smart devices to the coolest accessories, we have it all!"></Heading>
             </div>
             <Tabs>
-                <TabList className='flex justify-center -mt-16 gap-8'>
-                    <Tab selectedClassName="bg-white text-purple-500 font-bold text-lg outline-none" className='rounded-full px-10 py-2 border border-white hover:bg-white hover:text-black text-white transition duration-200 '>Cart</Tab>
-                    <Tab selectedClassName="bg-white text-purple-500 font-bold text-lg  outline-none" className='rounded-full px-10 py-2 border border-white hover:bg-white hover:text-black text-white transition duration-200 '>WishList</Tab>
+                <TabList className='flex justify-center -mt-16 gap-3 md:gap-4'>
+                    <Tab selectedClassName="bg-white !text-purple-500 font-bold text-lg outline-none" className='rounded-full px-7 md:px-9 py-2 border border-white hover:bg-white hover:text-black text-white transition duration-200 '>Cart</Tab>
+                    <Tab selectedClassName="bg-white !text-purple-500 font-bold text-lg  outline-none" className='rounded-full px-7 md:px-9 py-2 border border-white hover:bg-white hover:text-black text-white transition duration-200 '>WishList</Tab>
                 </TabList>
 
                 <TabPanel>

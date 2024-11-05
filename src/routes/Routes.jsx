@@ -9,11 +9,13 @@ import Statistics from "../pages/Statistics";
 import Dashboard from "../pages/Dashboard";
 import AllProductCards from '../Components/AllProductCards' ;
 import ProductDetails from "../Components/ProductDetails";
+import ErrorPage from "../Components/ErrorPage";
 
   const router = createBrowserRouter([
     {
       path: "/",
       element: <MainLayout></MainLayout>,
+      errorElement: <ErrorPage></ErrorPage>,
       children:[
         {
           path:'/',
