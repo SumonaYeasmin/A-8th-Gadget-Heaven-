@@ -2,11 +2,11 @@ import { NavLink } from "react-router-dom";
 
 const Banner = () => {
     return (
-        <div className="">
-            <div className="container mx-auto place-items-center bg-[#9538E2] px-1">
+        <div>
+            <div className="container mx-auto place-items-center bg-[#9538E2] px-1 md:px-16">
 
                 <h2 className=" text-xl md:text-3xl font-semibold text-[#FFFFFF] py-3 text-center">Upgrade Your Tech Accessorize with Gadget Heaven Accessories</h2>
-                <p className=" md:text-lg text-[#FFFFFF] pb-3 text-center">Explore the latest gadgets that will take your experience to the next level. From smart devices to the coolest accessories, we have it all!
+                <p className=" md:text-lg text-[#FFFFFF] pb-3 text-center md:px-10">Explore the latest gadgets that will take your experience to the next level. From smart devices to the coolest accessories, we have it all!
 
                 </p>
                 <div className="pb-5">
