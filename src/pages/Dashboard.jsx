@@ -1,10 +1,52 @@
+import Heading from "../Components/Heading";
+import { useLoaderData, useParams } from "react-router-dom";
+import { Tab, Tabs, TabList, TabPanel } from 'react-tabs';
+// import 'react-tabs/style/react-tabs.css';
+import Cartlist from "../Components/Cartlist";
+import Wishlist from "../Components/Wishlist";
+import { useEffect, useState } from "react";
+import { getStoredCardList } from "../Components/Utility";
 
 
 const Dashboard = () => {
+
+    const [cartProducts, setCartProducts] = useState([]);
+    
+    useEffect(() => {
+        const storedCart = getStoredCardList();
+        setCartProducts(storedCart)
+        // console.log(storedCart);
+    }, [])
+    // console.log(cartProducts)
+
     return (
+
         <div>
-            dasf
+
+            <div className="bg-purple-600 pt-10 pb-20 place-items-center">
+                <Heading title='Dashboard' subtitle="Explore the latest gadgets that will take your experience to the next level. From smart devices to the coolest accessories, we have it all!"></Heading>
+            </div>
+            <Tabs>
+                <TabList className='flex justify-center -mt-16 gap-8'>
+                    <Tab selectedClassName="bg-white text-purple-500 font-bold text-lg outline-none" className='rounded-full px-10 py-2 border border-white hover:bg-white hover:text-black text-white transition duration-200 '>Cart</Tab>
+                    <Tab selectedClassName="bg-white text-purple-500 font-bold text-lg  outline-none" className='rounded-full px-10 py-2 border border-white hover:bg-white hover:text-black text-white transition duration-200 '>WishList</Tab>
+                </TabList>
+
+                <TabPanel>
+                    {
+                        cartProducts.map(product=> <Cartlist key={product.product_id}  product={product}/>)
+                    }
+                    
+                </TabPanel>
+                <TabPanel>
+                    <Wishlist />
+                </TabPanel>
+            </Tabs>
+
         </div>
+
+
+
     );
 };
 

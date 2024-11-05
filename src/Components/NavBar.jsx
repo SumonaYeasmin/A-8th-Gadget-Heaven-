@@ -26,17 +26,17 @@ const NavBar = () => {
                             tabIndex={0}
                             className="menu menu-sm dropdown-content bg-base-100 rounded-box z-[1] mt-3 w-52 p-2 shadow">
                             <Link to='/'>Home</Link>
-                            <Link to='/ statistics'>Statistics</Link>
-                            <Link to='/ dashboard'>Dashboard</Link>
+                            <Link to='/statistics'>Statistics</Link>
+                            <Link to='/dashboard'>Dashboard</Link>
                         </ul>
                     </div>
-                    <a className="btn btn-ghost text-xl">Gadget Heaven</a>
+                    <a className="btn btn-ghost  text-base md:text-xl">Gadget Heaven</a>
                 </div>
                 <div className="navbar-center hidden lg:flex">
                     <ul className="menu menu-horizontal px-1 gap-5 text-base md:text-lg">
                         <Link to='/'>Home</Link>
-                        <Link to='/ statistics'>Statistics</Link>
-                        <Link to='/ dashboard'>Dashboard</Link>
+                        <Link to='/statistics'>Statistics</Link>
+                        <Link to='/dashboard'>Dashboard</Link>
                     </ul>
                 </div>
                 <div className="navbar-end gap-4">

@@ -8,6 +8,7 @@ import Home from "../pages/Home";
 import Statistics from "../pages/Statistics";
 import Dashboard from "../pages/Dashboard";
 import AllProductCards from '../Components/AllProductCards' ;
+import ProductDetails from "../Components/ProductDetails";
 
   const router = createBrowserRouter([
     {
@@ -32,12 +33,17 @@ import AllProductCards from '../Components/AllProductCards' ;
           ]
         },
         {
-          path:'/ statistics',
-          element: <Statistics></Statistics> ,
+          path:'/statistics',
+          element: <Statistics></Statistics>,
         },
         {
-          path:'/ dashboard',
-          element: <Dashboard></Dashboard> ,
+          path:'/dashboard',
+          element: <Dashboard></Dashboard>
+        },
+        {
+          path:'/product-details/:productId',
+          element: <ProductDetails></ProductDetails>,
+          loader: ()=> fetch('../all-product.json')
         },
       ]
     },

@@ -1,10 +1,10 @@
 
 
-const Heading = () => {
+const Heading = ({ title, subtitle }) => {
     return (
         <div>
-            <Heading title={'Browse Coffees By Category'}
-             subtitle={'Choose your desired coffee category to browse through specific coffees that fit in your test'}></Heading>
+            <h1 className="text-center text-white font-bold text-3xl mb-3">{title}</h1>
+            <p className="text-center text-white">{subtitle}</p>
         </div>
     );
 };

@@ -6,7 +6,7 @@
     "category": "Computers",
     "price": 1299.99,
     "description": "High-performance laptop for professionals and power users.",
-    "Specification": [
+    "specification": [
       "Processor: Intel Core i7, 11th Gen",
       "RAM: 16GB",
       "Storage: 512GB SSD",
@@ -23,7 +23,7 @@
     "category": "Computers",
     "price": 499.99,
     "description": "Affordable laptop for everyday tasks and online learning.",
-    "Specification": [
+    "specification": [
       "Processor: Intel Core i3, 10th Gen",
       "RAM: 8GB",
       "Storage: 256GB SSD",
@@ -39,7 +39,7 @@
     "category": "Computers",
     "price": 1799.99,
     "description": "Powerful gaming laptop with top-notch graphics and fast refresh rate.",
-    "Specification": [
+    "specification": [
       "Processor: AMD Ryzen 9",
       "RAM: 32GB",
       "Storage: 1TB SSD",
@@ -56,7 +56,7 @@
     "category": "Phones",
     "price": 1199.99,
     "description": "The latest iPhone with advanced features and an improved camera.",
-    "Specification": [
+    "specification": [
       "6.1-inch Super Retina XDR display",
       "A17 Bionic chip",
       "Triple-camera system",
@@ -73,7 +73,7 @@
     "category": "Phones",
     "price": 999.99,
     "description": "Flagship Samsung phone with stunning display and high-end camera.",
-    "Specification": [
+    "specification": [
       "6.5-inch Dynamic AMOLED 2X",
       "Snapdragon 8 Gen 2",
       "Quad-camera system",
@@ -90,7 +90,7 @@
     "category": "Phones",
     "price": 799.99,
     "description": "Google's latest smartphone with AI-powered features.",
-    "Specification": [
+    "specification": [
       "6.3-inch OLED display",
       "Google Tensor G3 chip",
       "Dual-camera system",
@@ -105,9 +105,9 @@
     "product_title": "SmartWatch Z",
     "product_image": "https://i.imgur.com/qMY56tB.jpeg",
     "category": "Smart Watches",
-    "price": 249.99,
+    "price": 79.99,
     "description": "Versatile smartwatch with fitness tracking and customizable watch faces.",
-    "Specification": [
+    "specification": [
       "1.5-inch AMOLED display",
       "Heart rate monitor",
       "GPS tracking",
@@ -124,7 +124,7 @@
     "category": "Smart Watches",
     "price": 179.99,
     "description": "Lightweight smartwatch for fitness enthusiasts.",
-    "Specification": [
+    "specification": [
       "1.2-inch LCD display",
       "Activity tracking",
       "Sleep monitoring",
@@ -139,9 +139,9 @@
     "product_title": "Fast Charger 30W",
     "product_image": "https://i.imgur.com/ea3J8B0.jpeg",
     "category": "Chargers",
-    "price": 29.99,
+    "price": 55.99,
     "description": "30W fast charger compatible with most smartphones and tablets.",
-    "Specification": [
+    "specification": [
       "Output: 30W",
       "USB-C and USB-A ports",
       "Overheat protection",
@@ -155,9 +155,9 @@
     "product_title": "Dual-Port USB Charger 20W",
     "product_image": "https://i.imgur.com/ea3J8B0.jpeg",
     "category": "Chargers",
-    "price": 19.99,
+    "price": 90.99,
     "description": "Dual-port USB charger for charging multiple devices simultaneously.",
-    "Specification": [
+    "specification": [
       "Output: 20W",
       "Dual USB-A ports",
       "Portable and compact",
@@ -171,9 +171,9 @@
     "product_title": "PowerMax 20000mAh Power Bank",
     "product_image": "https://i.imgur.com/bmUJmYU.jpeg",
     "category": "Power Bank",
-    "price": 49.99,
+    "price": 300.99,
     "description": "High-capacity power bank with dual USB output and quick charging.",
-    "Specification": [
+    "specification": [
       "Capacity: 20000mAh",
       "Dual USB output",
       "LED battery indicator",
@@ -187,9 +187,9 @@
     "product_title": "Mini 10000mAh Power Bank",
     "product_image": "https://i.imgur.com/bmUJmYU.jpeg",
     "category": "Power Bank",
-    "price": 29.99,
+    "price": 97.99,
     "description": "Compact and lightweight power bank for on-the-go charging.",
-    "Specification": [
+    "specification": [
       "Capacity: 10000mAh",
       "Single USB output",
       "Portable design",
