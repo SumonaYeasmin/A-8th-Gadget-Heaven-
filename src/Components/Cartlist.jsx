@@ -4,9 +4,9 @@ const Cartlist = ({product}) => {
     // console.log(product)
     const{product_image, product_title, price,description} = product;
     return (
-        <div className='container mx-auto mt-20 border-2 flex gap-10 '>
-            <div>
-            <img className='w-[200px] h-[200px] shadow-lg p-3' src={product_image} alt="" />
+        <div className='container mx-auto mt-10 border-2 flex gap-10 shadow-lg '>
+            <div className='p-3 '>
+            <img className='w-[200px] h-[200px] border p-3 rounded-lg shadow-lg' src={product_image} alt="" />
             </div>
             <div className='place-content-center'>
                 <h2 className=' text-lg md:text-2xl font-bold'>{product_title}</h2>

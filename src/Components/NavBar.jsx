@@ -4,7 +4,7 @@ import { LuShoppingCart } from "react-icons/lu";
 
 const NavBar = () => {
     return (
-        <div className=" bg-[#9538E2] text-white mx-12">
+        <div className=" bg-[#9538E2]  mx-12">
             <div className="navbar container mx-auto">
                 <div className="navbar-start">
                     <div className="dropdown">
@@ -24,16 +24,16 @@ const NavBar = () => {
                         </div>
                         <ul
                             tabIndex={0}
-                            className="menu menu-sm dropdown-content bg-base-100 rounded-box z-[1] mt-3 w-52 p-2 shadow">
+                            className="menu menu-sm dropdown-content bg-base-100 rounded-box z-[1] mt-3 w-52 p-2 shadow ">
                             <Link to='/'>Home</Link>
                             <Link to='/statistics'>Statistics</Link>
-                            <Link to='/dashboard'>Dashboard</Link>
+                            <Link to='/dashboard'>Dashboard</Link>      
                         </ul>
                     </div>
-                    <a className="btn btn-ghost  text-base md:text-xl">Gadget Heaven</a>
+                    <a className="btn btn-ghost  text-base md:text-xl text-white">Gadget Heaven</a>
                 </div>
                 <div className="navbar-center hidden lg:flex">
-                    <ul className="menu menu-horizontal px-1 gap-5 text-base md:text-lg">
+                    <ul className="menu menu-horizontal px-1 gap-5 text-base md:text-lg text-white ">
                         <Link to='/'>Home</Link>
                         <Link to='/statistics'>Statistics</Link>
                         <Link to='/dashboard'>Dashboard</Link>

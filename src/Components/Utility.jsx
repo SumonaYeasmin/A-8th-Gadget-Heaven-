@@ -31,7 +31,7 @@ const getStoredWishList = ()=>{
     const stordWish = localStorage.getItem('wish-list')
     if(stordWish){
         const stordWishListInt = JSON.parse(stordWish)
-        return console.log(stordWishListInt)
+        return stordWishListInt;
         
     }
     else{
@@ -47,7 +47,7 @@ const setStoredWishList =(wishList)=>{
     else{
         storedWishList.push(wishList);
         const stordWishListStr = JSON.stringify(storedWishList)
-        localStorage.setItem(stordWishListStr);
+        localStorage.setItem('wish-list', stordWishListStr);
     }
 }
 

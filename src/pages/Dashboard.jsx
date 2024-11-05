@@ -5,17 +5,22 @@ import { Tab, Tabs, TabList, TabPanel } from 'react-tabs';
 import Cartlist from "../Components/Cartlist";
 import Wishlist from "../Components/Wishlist";
 import { useEffect, useState } from "react";
-import { getStoredCardList } from "../Components/Utility";
+import { getStoredCardList, getStoredWishList } from "../Components/Utility";
 
 
 const Dashboard = () => {
 
     const [cartProducts, setCartProducts] = useState([]);
+    const [wishlistProducts, setWishlistProducts] = useState([]);
     
     useEffect(() => {
         const storedCart = getStoredCardList();
         setCartProducts(storedCart)
         // console.log(storedCart);
+
+        const storedWishlist = getStoredWishList();
+        // console.log(storedWishlist)
+        setWishlistProducts(storedWishlist)
     }, [])
     // console.log(cartProducts)
 
@@ -39,7 +44,10 @@ const Dashboard = () => {
                     
                 </TabPanel>
                 <TabPanel>
-                    <Wishlist />
+                    {
+                       wishlistProducts.map(product=> <Wishlist key={product.product_id} product = {product}/>) 
+                    }
+                    
                 </TabPanel>
             </Tabs>
 

@@ -3,7 +3,7 @@ import { FaRegHeart } from "react-icons/fa";
 import { IoCartOutline } from "react-icons/io5";
 import { useLoaderData, useParams } from "react-router-dom";
 import Heading from "./Heading";
-import { setStoredCardList } from "./Utility";
+import { setStoredCardList, setStoredWishList } from "./Utility";
 
 const ProductDetails = () => {
     const { productId } = useParams()
@@ -11,23 +11,23 @@ const ProductDetails = () => {
     const allProducts = useLoaderData()
     // console.log(allProducts);
     const [singleProductCard, setSingleProductCard] = useState({});
-    const [singleProductWishlist, setSingleProductWish] = useState({});
+    // const [singleProductWishlist, setSingleProductWish] = useState({});
 
     useEffect(() => {
         const singleProduct = allProducts.find(product => product.product_id === productId)
         setSingleProductCard(singleProduct);
     }, [allProducts, productId])
-    // console.log(singleProductCard);
 
-    useEffect(()=>{
-        
-    }, [])
     const { product_title, price, description, specification, availability, rating, product_image } = singleProductCard;
     // console.log(specification)
 
     const handleCart = (product) => {
-        console.log(product);
+        // console.log(product);
         setStoredCardList(product)
+    }
+    const handleWishlistBtn =(product)=>{
+        // console.log(wishProduct)
+        setStoredWishList(product)
     }
 
     return (
@@ -77,7 +77,7 @@ const ProductDetails = () => {
      
                         <div className="flex gap-4 pt-5">
                             <button onClick={() => handleCart(singleProductCard)} className="flex items-center gap-2 bg-primary hover:bg-gray-200 hover:text-black transition duration-200 rounded-full px-4 py-1 text-white">Add To Card <IoCartOutline size={20} /></button>
-                            <button onCanPlay={()=> handleWishlist()} className="rounded-full p-2 bg-white border hover:bg-gray-200 transition duration-200"><FaRegHeart size={20} /></button>
+                            <button onClick={()=> handleWishlistBtn(singleProductCard)} className="rounded-full p-2 bg-white border hover:bg-gray-200 transition duration-200"><FaRegHeart size={20} /></button>
                         </div>
                     </div>
                 </div>
