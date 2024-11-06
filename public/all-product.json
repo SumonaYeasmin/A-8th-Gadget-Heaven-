@@ -188,8 +188,8 @@
   },
   {
     "product_id": "S003",
-    "product_title": "Huawei Watch GT 3 Pro",
-    "product_image": "https://i.imgur.com/QqeWWk6.jpeg",
+    "product_title": "Huawei Watch",
+    "product_image": "https://i.imgur.com/NwDLop8.png",
     "category": "Smart Watches",
     "price": 179.99,
     "description": "Lightweight smartwatch for fitness enthusiasts.",
@@ -221,7 +221,7 @@
   },
   {
     "product_id": "CH002",
-    "product_title": "Dual-Port USB Charger 20W",
+    "product_title": "Dual-Port USB Charger",
     "product_image": "https://i.imgur.com/OZwbS0y.jpeg",
     "category": "Chargers",
     "price": 90.99,
@@ -256,7 +256,7 @@
   
   {
     "product_id": "PB001",
-    "product_title": "PowerMax 20000mAh Power Bank",
+    "product_title": "PowerMax Power Bank",
     "product_image": "https://i.imgur.com/bmUJmYU.jpeg",
     "category": "Power Bank",
     "price": 300.99,
@@ -272,7 +272,7 @@
   },
   {
     "product_id": "PB002",
-    "product_title": "Mini 10000mAh Power Bank",
+    "product_title": "Mini Power Bank",
     "product_image": "https://i.imgur.com/XGj0nIz.png",
     "category": "Power Bank",
     "price": 97.99,
@@ -288,7 +288,7 @@
   },
   {
     "product_id": "PB003",
-    "product_title": "Anker PowerCore 20100mAh Power Bank",
+    "product_title": "Anker PowerCore Power Bank",
     "product_image": "https://i.imgur.com/Wxea41y.jpeg",
     "category": "Power Bank",
     "price": 49.99,

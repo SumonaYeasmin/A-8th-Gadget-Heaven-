@@ -10,7 +10,7 @@ const Product = ({ product }) => {
         <img
           src={product_image}
           alt="product.."
-          className="rounded-xl border w-[250px] h-[200px] md:w-[350px] md:h-[220px] p-2 object-cover" />
+          className="rounded-xl border w-[250px] h-[200px] md:w-[350px] md:h-[220px] p-4 object-cover" />
       </figure>
       <div className="card-body">
         <h2 className="card-title font-bold">{product_title}</h2>
