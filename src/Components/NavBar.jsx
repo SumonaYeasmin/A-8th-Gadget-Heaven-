@@ -10,10 +10,11 @@ const NavBar = () => {
         <NavLink className={({isActive}) => `${isActive ? 'text-pink-800 rounded-lg font-medium  border border-pink-800 ' : ''} px-4 py-1`} to='/'>Home</NavLink>
         <NavLink className={({isActive}) => `${isActive ? 'text-pink-800 rounded-lg font-medium border border-pink-800' : ''} px-4 py-1`} to='/statistics'>Statistics</NavLink>
         <NavLink className={({isActive}) => `${isActive ? 'text-pink-800 rounded-lg font-medium border border-pink-800' : ''} px-4 py-1`} to='/dashboard'>Dashboard</NavLink>
+        <NavLink className={({isActive}) => `${isActive ? 'text-pink-800 rounded-lg font-medium  border border-pink-800 ' : ''} px-4 py-1`} to='/purchaseHistory'>PurchesHistory</NavLink>
     </>
     return (
         <div className="">
-            <div className="navbar pr-6 md:px-14 lg:px-0 container mx-auto">
+            <div className="navbar pr-6 md:px-14  container mx-auto">
                 <div className="navbar-start">
                     <div className="dropdown">
                         <div tabIndex={0} role="button" className="btn btn-ghost lg:hidden">
@@ -41,10 +42,10 @@ const NavBar = () => {
                             }
                         </ul>
                     </div>
-                    <a className="font-bold md:text-xl lg:text-2xl text-black">Gadget Heaven</a>
+                    <a className="font-bold md:text-xl xl:text-2xl text-black">Gadget Heaven</a>
                 </div>
                 <div className="navbar-center hidden lg:flex">
-                    <ul className="menu menu-horizontal px-1 gap-5 text-base md:text-lg text-black ">
+                    <ul className="menu menu-horizontal px-1 gap-5 lg:gap-1 xl:gap-5 text-base md:text-lg text-black ">
                         {/* <Link to='/'>Home</Link>
                         <Link to='/statistics'>Statistics</Link>
                         <Link to='/dashboard'>Dashboard</Link> */}

@@ -15,8 +15,8 @@ const Banner = () => {
                     <NavLink to={'/dashboard'}><button className=" bg-slate-200 px-4 py-2  rounded-xl">Shop Now</button></NavLink>
                 </div>
             </div>
-            <div className=" p-4 md:p-7 lg:p-10 -mt-16 md:-mt-48 lg:-mt-56 border-2 border-white bg-white/30 w-[250px] md:w-[500px] lg:w-[1000px] mx-auto rounded-2xl">
-                <img className="mx-auto rounded-2xl" src="https://i.imgur.com/wKamadO.jpeg" alt="" />
+            <div className=" p-4 md:p-7 lg:p-5 xl:p-9 -mt-16 md:-mt-48 lg:-mt-56 border-2 border-white bg-white/30 w-[250px] md:w-[500px] lg:w-2/3 mx-auto rounded-2xl">
+                <img className="mx-auto rounded-2xl lg:h-[420px] xl:h-[480px] 2xl:h-[550px] w-full" src="https://i.imgur.com/wKamadO.jpeg" alt="" />
             </div>
         </div>
     );

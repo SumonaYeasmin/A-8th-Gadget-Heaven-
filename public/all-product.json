@@ -4,7 +4,7 @@
     "product_title": "UltraBook X15",
     "product_image": "https://i.imgur.com/QPAAsjI.jpeg",
     "category": "Computers",
-    "price": 1299.99,
+    "price": 1299,
     "description": "High-performance laptop for professionals and power users.",
     "specification": [
       "Processor: Intel Core i7, 11th Gen",
@@ -17,27 +17,29 @@
     "rating": 4.5
   },
   {
-    "product_id": "C002",
-    "product_title": "HP",
-    "product_image":"https://i.imgur.com/jxzgAd3.png",
-    "category": "Computers",
-    "price": 499.99,
-    "description": "Affordable laptop for everyday tasks and online learning.",
+    "product_id": "S001",
+    "product_title": "SmartWatch Z",
+    "product_image": "https://i.imgur.com/qMY56tB.jpeg",
+    "category": "Smart Watches",
+    "price": 79,
+    "description": "Versatile smartwatch with fitness tracking and customizable watch faces.",
     "specification": [
-      "Processor: Intel Core i3, 10th Gen",
-      "RAM: 8GB",
-      "Storage: 256GB SSD",
-      "Display: 14-inch HD"
+      "1.5-inch AMOLED display",
+      "Heart rate monitor",
+      "GPS tracking",
+      "Battery life: Up to 7 days",
+      "Water resistance: 5 ATM"
     ],
     "availability": true,
-    "rating": 4.1
+    "rating": 4.6
   },
+ 
   {
     "product_id": "C003",
     "product_title": " Xaomi Gaming Monitor",
     "product_image": "https://i.imgur.com/booJirP.png",
     "category": "Computers",
-    "price": 1799.99,
+    "price": 1799,
     "description": "Powerful gaming laptop with top-notch graphics and fast refresh rate.",
     "specification": [
       "Processor: AMD Ryzen 9",
@@ -50,11 +52,28 @@
     "rating": 4.8
   },
   {
+    "product_id": "S002",
+    "product_title": "FitTrack Pro",
+    "product_image": "https://i.imgur.com/cqMW1Aj.jpeg",
+    "category": "Smart Watches",
+    "price": 179,
+    "description": "Lightweight smartwatch for fitness enthusiasts.",
+    "specification": [
+      "1.2-inch LCD display",
+      "Activity tracking",
+      "Sleep monitoring",
+      "Battery life: Up to 5 days",
+      "Waterproof"
+    ],
+    "availability": false,
+    "rating": 4.3
+  },
+  {
     "product_id": "C004",
     "product_title": "Acer Nitro 5",
     "product_image": "https://i.imgur.com/JZ2bo5v.jpeg",
     "category": "Gaming Laptops",
-    "price": 1099.99,
+    "price": 1099,
     "description": "A reliable choice for gamers with solid performance and high refresh rate.",
     "specification": [
       "Processor: AMD Ryzen 5 4600H",
@@ -67,28 +86,29 @@
     "rating": 4.6
   },
   {
-    "product_id": "C005",
-    "product_title": "HP Pavilion Gaming",
-    "product_image": "https://i.imgur.com/2b8oi3V.jpeg",
-    "category": "Computers",
-    "price": 1299.99,
-    "description": "Affordable gaming laptop with excellent performance and vibrant display.",
+    "product_id": "P003",
+    "product_title": "Google Pixel 8",
+    "product_image": "https://i.imgur.com/MU69cAy.jpeg",
+    "category": "Phones",
+    "price": 799,
+    "description": "Google's latest smartphone with AI-powered features.",
     "specification": [
-      "Processor: Intel Core i5-10300H",
-      "RAM: 8GB",
-      "Storage: 256GB SSD",
-      "Graphics: NVIDIA GTX 1650",
-      "Display: 15.6-inch FHD, 60Hz"
+      "6.3-inch OLED display",
+      "Google Tensor G3 chip",
+      "Dual-camera system",
+      "128GB storage",
+      "Android 14"
     ],
     "availability": true,
     "rating": 4.5
   },
+ 
   {
     "product_id": "C006",
     "product_title": "Asus TUF Gaming F15",
     "product_image": "https://i.imgur.com/SBOrX9Z.jpeg",
     "category": "Computers",
-    "price": 1099.99,
+    "price": 1099,
     "description": "Durable gaming laptop with military-grade build and impressive performance.",
     "specification": [
       "Processor: Intel Core i5-11400H",
@@ -106,7 +126,7 @@
     "product_title": "iPhone 15 Pro",
     "product_image": "https://i.ibb.co.com/ct0HYZp/download-1.jpg",
     "category": "Phones",
-    "price": 1199.99,
+    "price": 1199,
     "description": "The latest iPhone with advanced features and an improved camera.",
     "specification": [
       "6.1-inch Super Retina XDR display",
@@ -119,11 +139,28 @@
     "rating": 4.8
   },
   {
+    "product_id": "C005",
+    "product_title": "HP Pavilion Gaming",
+    "product_image": "https://i.imgur.com/2b8oi3V.jpeg",
+    "category": "Computers",
+    "price": 1299,
+    "description": "Affordable gaming laptop with excellent performance and vibrant display.",
+    "specification": [
+      "Processor: Intel Core i5-10300H",
+      "RAM: 8GB",
+      "Storage: 256GB SSD",
+      "Graphics: NVIDIA GTX 1650",
+      "Display: 15.6-inch FHD, 60Hz"
+    ],
+    "availability": true,
+    "rating": 4.5
+  },
+  {
     "product_id": "P002",
     "product_title": "Samsung Galaxy S23",
     "product_image": "https://i.imgur.com/w0YavL2.jpeg",
     "category": "Phones",
-    "price": 999.99,
+    "price": 999,
     "description": "Flagship Samsung phone with stunning display and high-end camera.",
     "specification": [
       "6.5-inch Dynamic AMOLED 2X",
@@ -136,62 +173,30 @@
     "rating": 4.7
   },
   {
-    "product_id": "P003",
-    "product_title": "Google Pixel 8",
-    "product_image": "https://i.imgur.com/MU69cAy.jpeg",
-    "category": "Phones",
-    "price": 799.99,
-    "description": "Google's latest smartphone with AI-powered features.",
+    "product_id": "C002",
+    "product_title": "HP",
+    "product_image":"https://i.imgur.com/jxzgAd3.png",
+    "category": "Computers",
+    "price": 499,
+    "description": "Affordable laptop for everyday tasks and online learning.",
     "specification": [
-      "6.3-inch OLED display",
-      "Google Tensor G3 chip",
-      "Dual-camera system",
-      "128GB storage",
-      "Android 14"
+      "Processor: Intel Core i3, 10th Gen",
+      "RAM: 8GB",
+      "Storage: 256GB SSD",
+      "Display: 14-inch HD"
     ],
     "availability": true,
-    "rating": 4.5
+    "rating": 4.1
   },
-  {
-    "product_id": "S001",
-    "product_title": "SmartWatch Z",
-    "product_image": "https://i.imgur.com/qMY56tB.jpeg",
-    "category": "Smart Watches",
-    "price": 79.99,
-    "description": "Versatile smartwatch with fitness tracking and customizable watch faces.",
-    "specification": [
-      "1.5-inch AMOLED display",
-      "Heart rate monitor",
-      "GPS tracking",
-      "Battery life: Up to 7 days",
-      "Water resistance: 5 ATM"
-    ],
-    "availability": true,
-    "rating": 4.6
-  },
-  {
-    "product_id": "S002",
-    "product_title": "FitTrack Pro",
-    "product_image": "https://i.imgur.com/cqMW1Aj.jpeg",
-    "category": "Smart Watches",
-    "price": 179.99,
-    "description": "Lightweight smartwatch for fitness enthusiasts.",
-    "specification": [
-      "1.2-inch LCD display",
-      "Activity tracking",
-      "Sleep monitoring",
-      "Battery life: Up to 5 days",
-      "Waterproof"
-    ],
-    "availability": false,
-    "rating": 4.3
-  },
+  
+
+
   {
     "product_id": "S003",
     "product_title": "Huawei Watch",
     "product_image": "https://i.imgur.com/NwDLop8.png",
     "category": "Smart Watches",
-    "price": 179.99,
+    "price": 179,
     "description": "Lightweight smartwatch for fitness enthusiasts.",
     "specification": [
       "1.2-inch LCD display",
@@ -208,7 +213,7 @@
     "product_title": "Fast Charger 30W",
     "product_image": "https://i.imgur.com/ea3J8B0.jpeg",
     "category": "Chargers",
-    "price": 55.99,
+    "price": 55,
     "description": "30W fast charger compatible with most smartphones and tablets.",
     "specification": [
       "Output: 30W",
@@ -224,7 +229,7 @@
     "product_title": "Dual-Port USB Charger",
     "product_image": "https://i.imgur.com/OZwbS0y.jpeg",
     "category": "Chargers",
-    "price": 90.99,
+    "price": 90,
     "description": "Dual-port USB charger for charging multiple devices simultaneously.",
     "specification": [
       "Output: 20W",
@@ -240,7 +245,7 @@
     "product_title": "Asus ROG Zephyrus G14 Charger",
     "product_image": "https://i.imgur.com/0xsNUhd.jpeg",
     "category": "Chargers",
-    "price": 99.99,
+    "price": 99,
     "description": "High-power original charger for Asus ROG Zephyrus G14, designed for fast charging and durability.",
     "specification": [
       "Power Output: 180W",
@@ -259,7 +264,7 @@
     "product_title": "PowerMax Power Bank",
     "product_image": "https://i.imgur.com/bmUJmYU.jpeg",
     "category": "Power Bank",
-    "price": 300.99,
+    "price": 300,
     "description": "High-capacity power bank with dual USB output and quick charging.",
     "specification": [
       "Capacity: 20000mAh",
@@ -275,7 +280,7 @@
     "product_title": "Mini Power Bank",
     "product_image": "https://i.imgur.com/XGj0nIz.png",
     "category": "Power Bank",
-    "price": 97.99,
+    "price": 97,
     "description": "Compact and lightweight power bank for on-the-go charging.",
     "specification": [
       "Capacity: 10000mAh",
@@ -291,7 +296,7 @@
     "product_title": "Anker PowerCore Power Bank",
     "product_image": "https://i.imgur.com/Wxea41y.jpeg",
     "category": "Power Bank",
-    "price": 49.99,
+    "price": 69,
     "description": "High-capacity portable power bank with fast charging technology, ideal for multiple devices.",
     "specification": [
       "Capacity: 20100mAh",

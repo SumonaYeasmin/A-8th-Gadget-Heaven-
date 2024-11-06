@@ -5,7 +5,7 @@ import { Tab, Tabs, TabList, TabPanel } from 'react-tabs';
 import Cartlist from "../Components/Cartlist";
 import Wishlist from "../Components/Wishlist";
 import { useEffect, useState } from "react";
-import { getStoredCardList, getStoredWishList, removeCartStoredData } from "../Components/Utility";
+import { getStoredCardList, getStoredWishList, removeCartStoredData, setStoredHistory } from "../Components/Utility";
 import { Helmet } from "react-helmet-async";
 
 
@@ -40,6 +40,9 @@ const Dashboard = () => {
     }
 
     const handlePurchase = () => {
+        cartProducts.filter(product => {
+            setStoredHistory(product);
+        });
         // console.log('purchase');
         const removeCart = removeCartStoredData();
         setCartProducts(removeCart);

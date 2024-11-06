@@ -10,6 +10,7 @@ import Dashboard from "../pages/Dashboard";
 import AllProductCards from '../Components/AllProductCards' ;
 import ProductDetails from "../Components/ProductDetails";
 import ErrorPage from "../Components/ErrorPage";
+import PurchaseHistory from "../pages/PurchaseHistory";
 
   const router = createBrowserRouter([
     {
@@ -42,6 +43,11 @@ import ErrorPage from "../Components/ErrorPage";
           path:'/dashboard',
           element: <Dashboard></Dashboard>
         },
+        {
+          path:'/purchaseHistory',
+          element: <PurchaseHistory></PurchaseHistory>
+        },
+        
         {
           path:'/product-details/:productId',
           element: <ProductDetails></ProductDetails>,

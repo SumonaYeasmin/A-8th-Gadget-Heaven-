@@ -5,6 +5,7 @@ import { useLoaderData, useParams } from "react-router-dom";
 import Heading from "./Heading";
 import { getStoredCardList, getStoredWishList, setStoredCardList, setStoredWishList } from "./Utility";
 import { useCart } from "../Context/Context";
+import { toast } from "react-toastify";
 
 const ProductDetails = () => {
 
@@ -32,7 +33,7 @@ const ProductDetails = () => {
         const storedCart = getStoredCardList();
         const isExist = storedCart.find(cart => cart.product_id === product.product_id);
         if (isExist) {
-            alert('You have alreday added this product in cart!');
+            toast.error('You have alreday added this product in cart!');
             return;
         }
 
@@ -47,7 +48,7 @@ const ProductDetails = () => {
         const storedWishList = getStoredWishList();
         const isExist = storedWishList.find(cart => cart.product_id === product.product_id);
         if (isExist) {
-            alert('You have alreday added this product in WishList!');
+            toast.error('You have alreday added this product in WishList!');
             return;
         }
 
