@@ -3,9 +3,14 @@ import { FaRegHeart } from "react-icons/fa";
 import { IoCartOutline } from "react-icons/io5";
 import { useLoaderData, useParams } from "react-router-dom";
 import Heading from "./Heading";
-import { setStoredCardList, setStoredWishList } from "./Utility";
+import { getStoredCardList, getStoredWishList, setStoredCardList, setStoredWishList } from "./Utility";
+import { useCart } from "../Context/Context";
 
 const ProductDetails = () => {
+
+    const { incrementCart, incrementWishlist } = useCart();
+    const [clickWishList, setClickWishList] = useState(false);
+
     const { productId } = useParams()
     // console.log(productId)
     const allProducts = useLoaderData()
@@ -23,11 +28,31 @@ const ProductDetails = () => {
 
     const handleCart = (product) => {
         // console.log(product);
+
+        const storedCart = getStoredCardList();
+        const isExist = storedCart.find(cart => cart.product_id === product.product_id);
+        if (isExist) {
+            alert('You have alreday added this product in cart!');
+            return;
+        }
+
         setStoredCardList(product)
+        incrementCart();
     }
-    const handleWishlistBtn =(product)=>{
+    const handleWishlistBtn = (product) => {
         // console.log(wishProduct)
-        setStoredWishList(product)
+        // setClickWishList(true);
+        setClickWishList(true);
+
+        const storedWishList = getStoredWishList();
+        const isExist = storedWishList.find(cart => cart.product_id === product.product_id);
+        if (isExist) {
+            alert('You have alreday added this product in WishList!');
+            return;
+        }
+
+        setStoredWishList(product);
+        incrementWishlist();
     }
 
     return (
@@ -74,10 +99,12 @@ const ProductDetails = () => {
                             </div>
                             <p className="bg-gray-100 px-2 rounded-full">{rating}</p>
                         </div>
-     
+
                         <div className="flex gap-4 pt-5">
+
                             <button onClick={() => handleCart(singleProductCard)} className="flex items-center gap-2 bg-primary hover:bg-gray-200 hover:text-black transition duration-200 rounded-full px-4 py-1 text-white">Add To Card <IoCartOutline size={20} /></button>
-                            <button onClick={()=> handleWishlistBtn(singleProductCard)} className="rounded-full p-2 bg-white border hover:bg-gray-200 transition duration-200"><FaRegHeart size={20} /></button>
+
+                            <button onClick={() => handleWishlistBtn(singleProductCard)} disabled={clickWishList} className={`${clickWishList && 'hover:bg-transparent text-gray-200'} rounded-full p-2 bg-white border hover:bg-gray-200 transition duration-200`}><FaRegHeart size={20} /></button>
                         </div>
                     </div>
                 </div>
