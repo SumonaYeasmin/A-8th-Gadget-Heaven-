@@ -1,9 +1,12 @@
+import { Helmet } from "react-helmet-async";
 
 
 const Statistics = () => {
     return (
         <div>
-            stat
+            <Helmet>
+                <title>Statistics / Gadget Heaven</title>
+            </Helmet>
         </div>
     );
 };

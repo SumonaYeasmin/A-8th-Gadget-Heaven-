@@ -1,6 +1,7 @@
 import { Outlet, useLoaderData } from "react-router-dom";
 import Banner from "../Components/Banner";
 import Categories from "../Components/Categories";
+import { Helmet } from "react-helmet-async";
 
 
 const Home = () => {
@@ -12,6 +13,9 @@ const Home = () => {
         <div>
             {/* <h3>This is Home Page</h3> */}
             {/* Banner  */}
+            <Helmet>
+                <title>Home / Gadget Heaven</title>
+            </Helmet>
             <Banner></Banner>
             <div className="container mx-auto">
                 <h1 className="text-center font-bold text-3xl my-8">Explore Cutting-Edge Gadgets</h1>

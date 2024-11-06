@@ -1,14 +1,17 @@
 import Heading from "../Components/Heading";
-import { useLoaderData, useParams } from "react-router-dom";
+import { useLoaderData, useNavigate, useParams } from "react-router-dom";
 import { Tab, Tabs, TabList, TabPanel } from 'react-tabs';
 // import 'react-tabs/style/react-tabs.css';
 import Cartlist from "../Components/Cartlist";
 import Wishlist from "../Components/Wishlist";
 import { useEffect, useState } from "react";
-import { getStoredCardList, getStoredWishList } from "../Components/Utility";
+import { getStoredCardList, getStoredWishList, removeCartStoredData } from "../Components/Utility";
+import { Helmet } from "react-helmet-async";
 
 
 const Dashboard = () => {
+
+    const navigate = useNavigate();
 
     const [cartProducts, setCartProducts] = useState([]);
     const [wishlistProducts, setWishlistProducts] = useState([]);
@@ -36,11 +39,25 @@ const Dashboard = () => {
         setCartProducts(sortByPrice);
     }
 
+    const handlePurchase = () => {
+        // console.log('purchase');
+        const removeCart = removeCartStoredData();
+        setCartProducts(removeCart);
+    }
+
+    const handleClose = () => {
+        // console.log('close')
+        setTotalPrice(0);
+        navigate('/');
+    }
+
     return (
 
         <div className="">
-
-            <div className="bg-purple-600 pt-10 pb-20 p-1 md:px-10">
+            <Helmet>
+                <title>Dashboard / Gadget Heaven</title>
+            </Helmet>
+            <div className="bg-purple-600 pt-10 pb-20 md:pb-30 p-1 md:px-10">
                 <Heading title='Dashboard' subtitle="Explore the latest gadgets that will take your experience to the next level. From smart devices to the coolest accessories, we have it all!"></Heading>
             </div>
             <Tabs>
@@ -51,13 +68,29 @@ const Dashboard = () => {
 
                 <TabPanel>
                     <div>
-                        <div className='flex justify-between items-center pt-10 container mx-auto'>
+                        <div className='flex justify-between items-center pt-10 container mx-auto p-2 gap-7'>
 
                             <h3 className='md:text-xl font-bold'>Cart</h3>
                             <div className='flex justify-center items-center gap-2 md:gap-5'>
-                                <p className='md:text-lg font-semibold'>Total Cost: {totalPrice}</p>
-                                <button onClick={() => handleSortByPrice()} className='md:text-lg font-medium text-purple-500 px-4 py-2 rounded-full border border-purple-700'>Sort by price</button>
-                                <button className='text-lg bg-purple-600 text-white font-medium px-4 py-2 border rounded-full'>Purchase</button>
+                                <p className=' text-[12px] md:text-lg font-semibold'>Total Cost: {totalPrice}</p>
+                                <button onClick={() => handleSortByPrice()} className='text-[12px] md:text-lg font-medium text-purple-500  md:px-4 py-2 rounded-md:rounded-full border border-purple-700 rounded-xl'>Sort by price</button>
+
+                                <button onClick={() => { document.getElementById('my_modal_5').showModal(); handlePurchase() }} disabled={cartProducts.length === 0} className={`${cartProducts.length === 0 && '!bg-gray-300'} text-[14px] md:text-lg bg-purple-600 text-white font-medium px-2 md:px-4 py-2 border rounded-full`}>Purchase</button>
+                                <dialog id="my_modal_5" className="modal modal-bottom sm:modal-middle">
+                                    <div className="modal-box">
+                                        <img className='mx-auto' src="https://i.ibb.co.com/rpYJVrs/Verify.png" alt="" />
+                                        <h3 className="font-bold text-2xl text-center">Payment Successfully</h3>
+                                        <p className="text-gray-500 text-center text-lg py-3">Thanks for purchasing</p>
+                                        <p className='text-gray-500 text-center'>Total: ${totalPrice}</p>
+                                        <div className="modal-action justify-center">
+                                            <form method="dialog">
+                                               
+                                                <button onClick={() => handleClose()} className="btn">Close</button>
+                                            </form>
+                                        </div>
+                                    </div>
+                                </dialog>
+
                             </div>
                         </div>
                         {

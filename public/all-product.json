@@ -2,7 +2,7 @@
   {
     "product_id": "C001",
     "product_title": "UltraBook X15",
-    "product_image": "https://i.imgur.com/WkPbZVt.jpeg",
+    "product_image": "https://i.imgur.com/QPAAsjI.jpeg",
     "category": "Computers",
     "price": 1299.99,
     "description": "High-performance laptop for professionals and power users.",
@@ -18,8 +18,8 @@
   },
   {
     "product_id": "C002",
-    "product_title": "BudgetBook 14",
-    "product_image":"https://i.imgur.com/WkPbZVt.jpeg",
+    "product_title": "HP",
+    "product_image":"https://i.imgur.com/jxzgAd3.png",
     "category": "Computers",
     "price": 499.99,
     "description": "Affordable laptop for everyday tasks and online learning.",
@@ -34,8 +34,8 @@
   },
   {
     "product_id": "C003",
-    "product_title": "Gaming Beast GX",
-    "product_image": "https://i.imgur.com/WkPbZVt.jpeg",
+    "product_title": " Xaomi Gaming Monitor",
+    "product_image": "https://i.imgur.com/booJirP.png",
     "category": "Computers",
     "price": 1799.99,
     "description": "Powerful gaming laptop with top-notch graphics and fast refresh rate.",
@@ -50,9 +50,61 @@
     "rating": 4.8
   },
   {
+    "product_id": "C004",
+    "product_title": "Acer Nitro 5",
+    "product_image": "https://i.imgur.com/JZ2bo5v.jpeg",
+    "category": "Gaming Laptops",
+    "price": 1099.99,
+    "description": "A reliable choice for gamers with solid performance and high refresh rate.",
+    "specification": [
+      "Processor: AMD Ryzen 5 4600H",
+      "RAM: 16GB",
+      "Storage: 512GB SSD",
+      "Graphics: NVIDIA GTX 1660 Ti",
+      "Display: 15.6-inch FHD, 144Hz"
+    ],
+    "availability": true,
+    "rating": 4.6
+  },
+  {
+    "product_id": "C005",
+    "product_title": "HP Pavilion Gaming",
+    "product_image": "https://i.imgur.com/2b8oi3V.jpeg",
+    "category": "Computers",
+    "price": 1299.99,
+    "description": "Affordable gaming laptop with excellent performance and vibrant display.",
+    "specification": [
+      "Processor: Intel Core i5-10300H",
+      "RAM: 8GB",
+      "Storage: 256GB SSD",
+      "Graphics: NVIDIA GTX 1650",
+      "Display: 15.6-inch FHD, 60Hz"
+    ],
+    "availability": true,
+    "rating": 4.5
+  },
+  {
+    "product_id": "C006",
+    "product_title": "Asus TUF Gaming F15",
+    "product_image": "https://i.imgur.com/SBOrX9Z.jpeg",
+    "category": "Computers",
+    "price": 1099.99,
+    "description": "Durable gaming laptop with military-grade build and impressive performance.",
+    "specification": [
+      "Processor: Intel Core i5-11400H",
+      "RAM: 8GB",
+      "Storage: 512GB SSD",
+      "Graphics: NVIDIA GTX 1650",
+      "Display: 15.6-inch FHD, 144Hz"
+    ],
+    "availability": true,
+    "rating": 4.5
+  },
+  
+  {
     "product_id": "P001",
     "product_title": "iPhone 15 Pro",
-    "product_image": "https://i.imgur.com/UrEQb1I.jpeg",
+    "product_image": "https://i.ibb.co.com/ct0HYZp/download-1.jpg",
     "category": "Phones",
     "price": 1199.99,
     "description": "The latest iPhone with advanced features and an improved camera.",
@@ -69,7 +121,7 @@
   {
     "product_id": "P002",
     "product_title": "Samsung Galaxy S23",
-    "product_image": "https://i.imgur.com/UrEQb1I.jpeg",
+    "product_image": "https://i.imgur.com/w0YavL2.jpeg",
     "category": "Phones",
     "price": 999.99,
     "description": "Flagship Samsung phone with stunning display and high-end camera.",
@@ -86,7 +138,7 @@
   {
     "product_id": "P003",
     "product_title": "Google Pixel 8",
-    "product_image": "https://i.imgur.com/UrEQb1I.jpeg",
+    "product_image": "https://i.imgur.com/MU69cAy.jpeg",
     "category": "Phones",
     "price": 799.99,
     "description": "Google's latest smartphone with AI-powered features.",
@@ -120,7 +172,24 @@
   {
     "product_id": "S002",
     "product_title": "FitTrack Pro",
-    "product_image": "https://i.imgur.com/qMY56tB.jpeg",
+    "product_image": "https://i.imgur.com/cqMW1Aj.jpeg",
+    "category": "Smart Watches",
+    "price": 179.99,
+    "description": "Lightweight smartwatch for fitness enthusiasts.",
+    "specification": [
+      "1.2-inch LCD display",
+      "Activity tracking",
+      "Sleep monitoring",
+      "Battery life: Up to 5 days",
+      "Waterproof"
+    ],
+    "availability": false,
+    "rating": 4.3
+  },
+  {
+    "product_id": "S003",
+    "product_title": "Huawei Watch GT 3 Pro",
+    "product_image": "https://i.imgur.com/QqeWWk6.jpeg",
     "category": "Smart Watches",
     "price": 179.99,
     "description": "Lightweight smartwatch for fitness enthusiasts.",
@@ -153,7 +222,7 @@
   {
     "product_id": "CH002",
     "product_title": "Dual-Port USB Charger 20W",
-    "product_image": "https://i.imgur.com/ea3J8B0.jpeg",
+    "product_image": "https://i.imgur.com/OZwbS0y.jpeg",
     "category": "Chargers",
     "price": 90.99,
     "description": "Dual-port USB charger for charging multiple devices simultaneously.",
@@ -166,6 +235,25 @@
     "availability": true,
     "rating": 4.2
   },
+  {
+    "product_id": "CH003",
+    "product_title": "Asus ROG Zephyrus G14 Charger",
+    "product_image": "https://i.imgur.com/0xsNUhd.jpeg",
+    "category": "Chargers",
+    "price": 99.99,
+    "description": "High-power original charger for Asus ROG Zephyrus G14, designed for fast charging and durability.",
+    "specification": [
+      "Power Output: 180W",
+      "Input Voltage: 100-240V AC",
+      "Output Voltage: 20V DC",
+      "Connector Size: 6.0mm x 3.7mm",
+      "Cable Length: 1.5 meters",
+      "Compatible Models: Asus ROG Zephyrus G14, G15"
+    ],
+    "availability": true,
+    "rating": 4.8
+  },
+  
   {
     "product_id": "PB001",
     "product_title": "PowerMax 20000mAh Power Bank",
@@ -185,7 +273,7 @@
   {
     "product_id": "PB002",
     "product_title": "Mini 10000mAh Power Bank",
-    "product_image": "https://i.imgur.com/bmUJmYU.jpeg",
+    "product_image": "https://i.imgur.com/XGj0nIz.png",
     "category": "Power Bank",
     "price": 97.99,
     "description": "Compact and lightweight power bank for on-the-go charging.",
@@ -197,5 +285,25 @@
     ],
     "availability": false,
     "rating": 4.4
+  },
+  {
+    "product_id": "PB003",
+    "product_title": "Anker PowerCore 20100mAh Power Bank",
+    "product_image": "https://i.imgur.com/Wxea41y.jpeg",
+    "category": "Power Bank",
+    "price": 49.99,
+    "description": "High-capacity portable power bank with fast charging technology, ideal for multiple devices.",
+    "specification": [
+      "Capacity: 20100mAh",
+      "Input: 5V / 2A",
+      "Output: 5V / 4.8A (Dual USB Ports)",
+      "Weight: 356g",
+      "Dimensions: 166 x 58 x 22mm",
+      "Charging Time: Approximately 10 hours (with 2A charger)",
+      "Compatibility: Compatible with most smartphones, tablets, and USB-powered devices"
+    ],
+    "availability": true,
+    "rating": 4.7
   }
+  
 ]

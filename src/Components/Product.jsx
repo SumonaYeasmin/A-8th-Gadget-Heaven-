@@ -5,14 +5,14 @@ const Product = ({ product }) => {
   // console.log(product)
   const { product_title, price,product_image,product_id } = product
   return (
-    <div className=" bg-base-100 shadow-xl">
-      <figure className="px-10 pt-10">
+    <div className=" bg-base-100 shadow-md border-2">
+      <figure className=" px-5 pt-5 md:pt-7">
         <img
           src={product_image}
           alt="product.."
-          className="rounded-xl border shadow-xl md:w-[300px] md:h-[250px]" />
+          className="rounded-xl border w-[250px] h-[200px] md:w-[350px] md:h-[220px] p-2 object-cover" />
       </figure>
-      <div className="card-body ">
+      <div className="card-body">
         <h2 className="card-title font-bold">{product_title}</h2>
 
         <p className="font-medium md:text-lg">Price: $ {price} </p>
