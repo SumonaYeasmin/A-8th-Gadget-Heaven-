@@ -33,10 +33,9 @@
     "availability": true,
     "rating": 4.6
   },
- 
   {
     "product_id": "C003",
-    "product_title": " Xaomi Gaming Monitor",
+    "product_title": "Xaomi Gaming Monitor",
     "product_image": "https://i.imgur.com/booJirP.png",
     "category": "Computers",
     "price": 1799,
@@ -72,7 +71,7 @@
     "product_id": "C004",
     "product_title": "Acer Nitro 5",
     "product_image": "https://i.imgur.com/JZ2bo5v.jpeg",
-    "category": "Gaming Laptops",
+    "category": "Computers",
     "price": 1099,
     "description": "A reliable choice for gamers with solid performance and high refresh rate.",
     "specification": [
@@ -102,7 +101,6 @@
     "availability": true,
     "rating": 4.5
   },
- 
   {
     "product_id": "C006",
     "product_title": "Asus TUF Gaming F15",
@@ -120,7 +118,6 @@
     "availability": true,
     "rating": 4.5
   },
-  
   {
     "product_id": "P001",
     "product_title": "iPhone 15 Pro",
@@ -173,25 +170,6 @@
     "rating": 4.7
   },
   {
-    "product_id": "C002",
-    "product_title": "HP",
-    "product_image":"https://i.imgur.com/jxzgAd3.png",
-    "category": "Computers",
-    "price": 499,
-    "description": "Affordable laptop for everyday tasks and online learning.",
-    "specification": [
-      "Processor: Intel Core i3, 10th Gen",
-      "RAM: 8GB",
-      "Storage: 256GB SSD",
-      "Display: 14-inch HD"
-    ],
-    "availability": true,
-    "rating": 4.1
-  },
-  
-
-
-  {
     "product_id": "S003",
     "product_title": "Huawei Watch",
     "product_image": "https://i.imgur.com/NwDLop8.png",
@@ -241,44 +219,6 @@
     "rating": 4.2
   },
   {
-    "product_id": "C006",
-    "product_title": "HP Pavilion 15",
-    "product_image": "https://i.imgur.com/jxzgAd3.png",
-    "category": "Computers",
-    "price": 749,
-    "description": "Versatile and reliable laptop with excellent performance for everyday computing tasks.",
-    "specification": [
-      "Processor: Intel Core i5-1135G7",
-      "RAM: 8GB",
-      "Storage: 512GB SSD",
-      "Graphics: Intel Iris Xe",
-      "Display: 15.6-inch FHD, 1920x1080",
-      "Battery Life: Up to 8 hours"
-    ],
-    "availability": true,
-    "rating": 4.6
-  },
-  
-  {
-    "product_id": "CH003",
-    "product_title": "Asus ROG Zephyrus G14 Charger",
-    "product_image": "https://i.imgur.com/0xsNUhd.jpeg",
-    "category": "Chargers",
-    "price": 99,
-    "description": "High-power original charger for Asus ROG Zephyrus G14, designed for fast charging and durability.",
-    "specification": [
-      "Power Output: 180W",
-      "Input Voltage: 100-240V AC",
-      "Output Voltage: 20V DC",
-      "Connector Size: 6.0mm x 3.7mm",
-      "Cable Length: 1.5 meters",
-      "Compatible Models: Asus ROG Zephyrus G14, G15"
-    ],
-    "availability": true,
-    "rating": 4.8
-  },
-  
-  {
     "product_id": "PB001",
     "product_title": "PowerMax Power Bank",
     "product_image": "https://i.imgur.com/bmUJmYU.jpeg",
@@ -302,32 +242,29 @@
     "price": 97,
     "description": "Compact and lightweight power bank for on-the-go charging.",
     "specification": [
-      "Capacity: 10000mAh",
+      "Capacity: 5000mAh",
       "Single USB output",
       "Portable design",
-      "Battery status indicator"
+      "LED battery indicator"
     ],
     "availability": false,
-    "rating": 4.4
+    "rating": 4.2
   },
   {
-    "product_id": "PB003",
-    "product_title": "Anker PowerCore Power Bank",
-    "product_image": "https://i.imgur.com/Wxea41y.jpeg",
-    "category": "Power Bank",
-    "price": 69,
-    "description": "High-capacity portable power bank with fast charging technology, ideal for multiple devices.",
+    "product_id": "C007",
+    "product_title": "HP Spectre x360",
+    "product_image": "https://i.ibb.co.com/k2T8wP7/download-8.jpg",
+    "category": "Computers",
+    "price": 1399,
+    "description": "High-performance 2-in-1 laptop with stunning design.",
     "specification": [
-      "Capacity: 20100mAh",
-      "Input: 5V / 2A",
-      "Output: 5V / 4.8A (Dual USB Ports)",
-      "Weight: 356g",
-      "Dimensions: 166 x 58 x 22mm",
-      "Charging Time: Approximately 10 hours (with 2A charger)",
-      "Compatibility: Compatible with most smartphones, tablets, and USB-powered devices"
+      "13.5-inch OLED display",
+      "Intel Core i7 processor",
+      "16GB RAM",
+      "512GB SSD",
+      "Convertible design"
     ],
     "availability": true,
-    "rating": 4.7
+    "rating": 4.8
   }
-  
 ]
