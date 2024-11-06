@@ -21,17 +21,17 @@ import PurchaseHistory from "../pages/PurchaseHistory";
         {
           path:'/',
           element: <Home></Home>,
-          loader: () => fetch('../categories.json'),
+          loader: () => fetch('/categories.json'),
           children: [
             {
               path: '/',
               element: <AllProductCards />,
-              loader: ()=> fetch('../all-product.json')
+              loader: ()=> fetch('/all-product.json')
             },
             {
               path: '/:category',
               element: <AllProductCards />,
-              loader: ()=> fetch('../all-product.json')
+              loader: ()=> fetch('/all-product.json')
             }
           ]
         },
@@ -51,7 +51,7 @@ import PurchaseHistory from "../pages/PurchaseHistory";
         {
           path:'/product-details/:productId',
           element: <ProductDetails></ProductDetails>,
-          loader: ()=> fetch('../all-product.json')
+          loader: ()=> fetch('/all-product.json')
         },
       ]
     },

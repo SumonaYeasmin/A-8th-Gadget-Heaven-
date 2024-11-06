@@ -241,6 +241,25 @@
     "rating": 4.2
   },
   {
+    "product_id": "C006",
+    "product_title": "HP Pavilion 15",
+    "product_image": "https://i.imgur.com/jxzgAd3.png",
+    "category": "Computers",
+    "price": 749,
+    "description": "Versatile and reliable laptop with excellent performance for everyday computing tasks.",
+    "specification": [
+      "Processor: Intel Core i5-1135G7",
+      "RAM: 8GB",
+      "Storage: 512GB SSD",
+      "Graphics: Intel Iris Xe",
+      "Display: 15.6-inch FHD, 1920x1080",
+      "Battery Life: Up to 8 hours"
+    ],
+    "availability": true,
+    "rating": 4.6
+  },
+  
+  {
     "product_id": "CH003",
     "product_title": "Asus ROG Zephyrus G14 Charger",
     "product_image": "https://i.imgur.com/0xsNUhd.jpeg",
